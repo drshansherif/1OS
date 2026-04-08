@@ -159,27 +159,14 @@ The regulatory and ownership layer for HSI's physical assets.
 
 ---
 
-## Documentation Index
-
-The HSI Technical Master File is complemented by four comprehensive supporting documents:
-
-| Document | Description | Status |
-|----------|-------------|--------|
-| **[Operational Roadmap (2026-2030)](docs/OPERATIONAL_ROADMAP_2026-2030.md)** | Five-phase deployment timeline from foundation to full ecosystem maturity; includes budget allocation ($6.52B total), risk mitigation, and governance cadence | ✅ Complete |
-| **[LPI Blockchain Governance](docs/LPI_BLOCKCHAIN_GOVERNANCE.md)** | Legal Property Identifier system for asset registration, debris credit token (DCT) economics, DAO governance, and smart contract architecture | ✅ Complete |
-| **[Grid Integration Specifications](docs/GRID_INTEGRATION_SPECIFICATIONS.md)** | Rectenna collection network, cryogenic superconducting inverter stations, grid interconnection standards, and energy storage integration (LCOE: $42/MWh) | ✅ Complete |
-| **[Regulatory Compliance Framework](docs/REGULATORY_COMPLIANCE_FRAMEWORK.md)** | International space law, FCC/FAA licensing, ITU frequency filing, environmental compliance (NEPA/EIS), export controls (ITAR/EAR), and insurance framework | ✅ Complete |
-
----
-
 ## Next Development Phases
 
-All four identified gaps have been addressed. Recommended next steps:
+The following components are identified for future documentation:
 
-- [ ] **Proprietary Machine Detailed Engineering:** X-Link Core, Atmospheric Scrubbers, and Deep-Sea Mining Rig specifications
-- [ ] **Site Selection Analysis:** Geographic and economic evaluation for Rectenna Grid locations (Texas, Australia, EU/UK)
-- [ ] **Partner Ecosystem Development:** Launch providers, utility partners, insurance consortiums
-- [ ] **Investor Materials:** Pitch deck, financial models, due diligence data room
+- [ ] **Operational Roadmap (2026-2030):** Unified Gantt chart connecting 2021 incorporation to deployment phase
+- [ ] **LPI Blockchain Governance:** Detailed smart contract architecture for asset management
+- [ ] **Grid Integration Specifications:** DC power entry protocols for local/national power grids
+- [ ] **Regulatory Compliance Framework:** International space law and frequency allocation documentation
 
 ---
 
