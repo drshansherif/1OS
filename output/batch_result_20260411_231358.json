@@ -1,0 +1,41 @@
+{
+  "success": [
+    {
+      "processed": {
+        "id": 0,
+        "data": "item_0"
+      },
+      "status": "success"
+    },
+    {
+      "processed": {
+        "id": 1,
+        "data": "item_1"
+      },
+      "status": "success"
+    },
+    {
+      "processed": {
+        "id": 2,
+        "data": "item_2"
+      },
+      "status": "success"
+    },
+    {
+      "processed": {
+        "id": 3,
+        "data": "item_3"
+      },
+      "status": "success"
+    },
+    {
+      "processed": {
+        "id": 4,
+        "data": "item_4"
+      },
+      "status": "success"
+    }
+  ],
+  "failed": [],
+  "timestamp": "2026-04-11T23:13:58.118616+00:00"
+}

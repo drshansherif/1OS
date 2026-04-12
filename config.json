@@ -1,0 +1,24 @@
+{
+  "project_id": "jarvis_core_v1",
+  "execution_mode": "async",
+  "logging": {
+    "level": "DEBUG",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "agent_readable": true
+  },
+  "networking": {
+    "timeout_seconds": 30,
+    "retry_attempts": 3,
+    "user_agent": "Mozilla/5.0 (JarvisBot/1.0)"
+  },
+  "modules": {
+    "scraper": {
+      "enabled": false,
+      "target_domains": []
+    },
+    "processor": {
+      "enabled": true,
+      "batch_size": 100
+    }
+  }
+}
