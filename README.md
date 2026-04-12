@@ -1,5 +1,61 @@
 # Harver Space Industries (HSI) - Technical Master File
 
+## J.A.R.V.I.S. TECHNICAL CORE INTEGRATION
+
+**Status:** ✅ ACTIVE - Production Ready  
+**Version:** 1.0  
+**Python:** 3.12+
+
+### Core Module: `jarvis_core.py`
+
+The J.A.R.V.I.S. Technical Core is now integrated as the primary async processing engine for HSI operations.
+
+#### Architecture
+
+```
+┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
+│   Config Class  │────▶│  Engine Class   │────▶│  Output Class   │
+│                 │     │                 │     │                 │
+│ - Load JSON     │     │ - Async Process │     │ - Save Results  │
+│ - Validation    │     │ - Retry Logic   │     │ - Formatting    │
+│ - Logging Setup │     │ - Error Handle  │     │ - Agent Feedback│
+└─────────────────┘     └─────────────────┘     └─────────────────┘
+```
+
+#### Features
+
+- **Async Execution**: All networking/scraping tasks use `asyncio` for non-blocking performance
+- **Error Resilience**: Robust `try-except` blocks with agent-readable logging
+- **Modular Design**: Separated into `Config`, `Engine`, and `Output` classes
+- **Python 3.12+**: Utilizes modern Python features (timezone-aware datetimes, type hints)
+
+#### Quick Start
+
+```python
+import asyncio
+from jarvis_core import Config, Engine, Output
+
+async def main():
+    config = Config()
+    engine = Engine(config)
+    output = Output(config, engine)
+    
+    await engine.initialize()
+    
+    # Process your items
+    items = [{'id': 1, 'data': 'example'}]
+    results = await engine.process_batch(items)
+    
+    output.save_results(results, 'my_results')
+    
+    await engine.shutdown()
+
+if __name__ == '__main__':
+    asyncio.run(main())
+```
+
+---
+
 ## Executive Identity & Philosophy
 
 **Founder:** Shaan Sherif  

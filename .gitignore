@@ -1,1 +1,34 @@
-(docs/GRID_INTEGRATION_SPECIFICATIONS.md, docs/LPI_BLOCKCHAIN_GOVERNANCE.md, docs/OPERATIONAL_ROADMAP_2026-2030.md, docs/REGULATORY_COMPLIANCE_FRAMEWORK.md, README.md)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
+```
